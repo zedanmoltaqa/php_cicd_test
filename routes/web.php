@@ -13,5 +13,6 @@ Route::get('/health', function () {
         'service' => 'Laravel Application',
         'version' => app()->version(),
         'environment' => app()->environment(),
+        'user' => 'zedan 3amk'
     ]); 
 });
